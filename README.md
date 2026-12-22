@@ -62,3 +62,4 @@ Set the analyzer to low resolution and leave it there. People chase every spike 
 FabFilter and Pro Q are trademarks of FabFilter Software Instruments. This page is an independent write-up and is not affiliated with or endorsed by the vendor. Plugin behavior may differ across versions and hosts.
 
 <!-- m:7ce49e0ebb -->
+
